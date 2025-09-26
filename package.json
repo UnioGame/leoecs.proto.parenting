@@ -1,0 +1,19 @@
+{
+    "name": "ru.leopotam.ecsproto.parenting",
+    "author": "Leopotam",
+    "displayName": "LeoECS Proto Parenting",
+    "description": "LeoECS Proto Parenting - Взаимоотношение родитель-ребенок для сущностей.",
+    "unity": "2021.3",
+    "version": "2025.9.4",
+    "keywords": [
+        "leoecs",
+        "proto",
+        "parenting",
+        "performance"
+    ],
+    "dependencies": {},
+    "repository": {
+        "type": "git",
+        "url": "https://gitverse.ru/leopotam/ecsproto.parenting.git"
+    }
+}
